@@ -35,3 +35,7 @@ npx serve .
 ```
 
 ثم افتح العنوان الظاهر. مسح الكاميرا يتطلب HTTPS أو localhost.
+
+## مواصفات الكتالوج
+
+مواصفات الجانب الإداري للكتالوج (المنتج، المتغيّرات، الباركود، وشاشة المسح عند الرفّ) مكتوبة في مستودع الخادم: [CATALOGUE-SPEC.md](https://github.com/hasancraft/shop-scanner-api/blob/main/CATALOGUE-SPEC.md).
